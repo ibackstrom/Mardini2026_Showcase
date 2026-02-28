@@ -2,9 +2,9 @@
 
 # ✦ MARDINI 2026 ✦
 
-**A Daily Houdini Challenge — One Effect Per Day**
+**A Daily Houdini Challenge**
 
-*Exploring procedural art, simulations & motion design throughout March 2026*
+*Exploring procedural art, simulations throughout March 2026*
 
 ---
 
